@@ -4,7 +4,7 @@
 
 ## 💫 About Me:
 
-Soy Eduardo, desarrollador de aplicaciones multiplataforma especializado en desarrollo web moderno.<br>
+Soy Eduardo, desarrollador de aplicaciones web especializado en desarrollo web moderno.<br>
 
 - 💻 Trabajo principalmente con Vue3 + Nuxt.js, TypeScript y Vitest para crear aplicaciones web robustas y eficientes.
 - 🔧 Me enfoco en escribir código limpio, mantenible y siguiendo las mejores prácticas de desarrollo.
